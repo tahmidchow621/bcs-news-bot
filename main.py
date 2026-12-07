@@ -18,13 +18,16 @@ FEEDS = {
     "The Daily Star":   "https://www.thedailystar.net/frontpage/rss.xml",
     "The Daily Star (Bangladesh)": "https://www.thedailystar.net/news/bangladesh/rss.xml",
     "Prothom Alo":      "https://www.prothomalo.com/feed/",
-    "Dhaka Tribune":    "https://www.dhakatribune.com/feed/",
+    "Dhaka Tribune":    "https://www.dhakatribune.com/feed",
     "The Business Standard": "https://www.tbsnews.net/rss.xml",
-    "Prothom Alo (English)": "https://en.prothomalo.com/feed/",
+    "New Age":          "https://www.newagebd.net/rss",
     "BBC World":        "http://feeds.bbci.co.uk/news/world/rss.xml",
     "Al Jazeera":       "https://www.aljazeera.com/xml/rss/all.xml",
 }
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+# Tried in order; if one is retired/unavailable (404) the next is used automatically.
+# Model names verified against https://ai.google.dev/gemini-api/docs/models (Dec 2026).
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash-lite",
+                      "gemini-3.6-flash", "gemini-3.8-flash"] if m]
 MIN_SCORE = int(os.environ.get("MIN_SCORE", "4"))   # keep items scoring >= this
 MAX_AGE_HOURS = 36
 BATCH_SIZE = 60
@@ -107,16 +110,20 @@ def score_batch(client, batch):
     lines = "\n".join(f"{i}. [{a['source']}] {a['title']} -- {a['snippet'][:150]}"
                       for i, a in enumerate(batch))
     prompt = PROMPT.format(lang=WHY_LANGUAGE, items=lines)
-    for attempt in range(3):
-        try:
-            resp = client.models.generate_content(
-                model=MODEL, contents=prompt,
-                config={"response_mime_type": "application/json", "temperature": 0.2})
-            text = re.sub(r"^```(?:json)?|```$", "", resp.text.strip(), flags=re.M).strip()
-            return json.loads(text)
-        except Exception as e:
-            print(f"[warn] AI attempt {attempt+1} failed: {e}", file=sys.stderr)
-            time.sleep(5 * (attempt + 1))
+    for model in MODELS:
+        for attempt in range(3):
+            try:
+                resp = client.models.generate_content(
+                    model=model, contents=prompt,
+                    config={"response_mime_type": "application/json", "temperature": 0.2})
+                text = re.sub(r"^```(?:json)?|```$", "", resp.text.strip(), flags=re.M).strip()
+                return json.loads(text)
+            except Exception as e:
+                msg = str(e)
+                print(f"[warn] {model} attempt {attempt+1} failed: {msg[:200]}", file=sys.stderr)
+                if "404" in msg or "NOT_FOUND" in msg:
+                    break                      # model unavailable: go to next model now
+                time.sleep(5 * (attempt + 1))
     return []
 
 def build_feed(items):
