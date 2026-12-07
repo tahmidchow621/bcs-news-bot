@@ -31,7 +31,7 @@ FEEDS = {
 # Model names verified against https://ai.google.dev/gemini-api/docs/models
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-2.0-flash",
                       "gemini-2.0-flash-lite", "gemini-1.5-flash"] if m]
-MIN_SCORE = int(os.environ.get("MIN_SCORE", "4"))   # keep items scoring >= this
+MIN_SCORE = int(os.environ.get("MIN_SCORE", "3"))   # keep items scoring >= this
 MAX_AGE_HOURS = 36
 BATCH_SIZE = 60
 KEEP_DAYS = 7                                       # feed shows the last N days
