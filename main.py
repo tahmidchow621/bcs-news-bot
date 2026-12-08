@@ -29,8 +29,8 @@ FEEDS = {
 }
 # Tried in order; if one is retired/unavailable (404) the next is used automatically.
 # Model names verified against https://ai.google.dev/gemini-api/docs/models
-MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-2.0-flash",
-                      "gemini-2.0-flash-lite", "gemini-1.5-flash"] if m]
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-4-hydrogen",
+                      "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] if m]
 MIN_SCORE = int(os.environ.get("MIN_SCORE", "3"))   # keep items scoring >= this
 MAX_AGE_HOURS = 36
 BATCH_SIZE = 60
