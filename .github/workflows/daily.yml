@@ -1,7 +1,7 @@
 name: Daily BCS feed
 on:
   schedule:
-    - cron: "30 0 * * *"      # 00:30 UTC = 06:30 AM Bangladesh time
+    - cron: "17 0 * * *"      # 00:17 UTC = 06:17 AM Bangladesh time
   workflow_dispatch:           # lets you run it manually from the Actions tab
 permissions:
   contents: write
