@@ -34,7 +34,7 @@ MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-4-hydrogen",
 MIN_SCORE = int(os.environ.get("MIN_SCORE", "3"))   # keep items scoring >= this
 MAX_AGE_HOURS = 36
 BATCH_SIZE = 60
-KEEP_DAYS = 7                                       # feed shows the last N days
+KEEP_DAYS = 3                                       # feed shows the last N days
 WHY_LANGUAGE = os.environ.get("WHY_LANGUAGE", "Bangla")  # or "English"
 SITE_URL = os.environ.get("SITE_URL", "https://YOUR-USERNAME.github.io/bcs-news-bot/")
 
