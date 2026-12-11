@@ -139,6 +139,7 @@ def build_feed(items):
     fg.link(href=SITE_URL, rel="alternate")
     fg.description("AI-filtered daily news that matters for BCS preparation")
     fg.language("en")
+    fg.image(url=SITE_URL + "bcs-logo-144.png", title="BCS Daily News", link=SITE_URL)
     for it in sorted(items, key=lambda x: x["published"], reverse=True):
         fe = fg.add_entry()
         fe.id(it["link"])
