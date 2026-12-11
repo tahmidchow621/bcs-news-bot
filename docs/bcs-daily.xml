@@ -6,24 +6,13 @@
     <description>AI-filtered daily news that matters for BCS preparation</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
+    <image>
+      <url>https://tahmidchow621.github.io/bcs-news-bot/bcs-logo-144.png</url>
+      <title>BCS Daily News</title>
+      <link>https://tahmidchow621.github.io/bcs-news-bot/</link>
+    </image>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:33:55 +0000</lastBuildDate>
-    <item>
-      <title>[Economy &amp; Business] Private credit growth up in Oct</title>
-      <link>https://www.thedailystar.net/news/bangladesh/news/private-credit-growth-oct-4354571</link>
-      <description>বেসরকারি খাতের ঋণপ্রবাহের প্রবৃদ্ধি দেশের সামষ্টিক অর্থনীতির গুরুত্বপূর্ণ সূচক।  (Source: The Daily Star (Bangladesh), relevance 4/5)</description>
-      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/private-credit-growth-oct-4354571</guid>
-      <category>Economy &amp; Business</category>
-      <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Economy &amp; Business] Bangladesh may achieve zero poverty before 2040</title>
-      <link>https://www.thedailystar.net/news/bangladesh/news/bangladesh-may-achieve-zero-poverty-2040-4354576</link>
-      <description>দারিদ্র্য বিমোচন ও সরকারের ফ্যামিলি কার্ড স্কিম সংক্রান্ত অর্থনৈতিক লক্ষ্য।  (Source: The Daily Star (Bangladesh), relevance 4/5)</description>
-      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/bangladesh-may-achieve-zero-poverty-2040-4354576</guid>
-      <category>Economy &amp; Business</category>
-      <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 09:07:17 +0000</lastBuildDate>
     <item>
       <title>[আন্তর্জাতিক রাজনীতি] What hurdles remain for Eisenkot to become Israel's next PM?</title>
       <link>https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss</link>
@@ -153,30 +142,6 @@
       <pubDate>Mon, 07 Dec 2026 09:46:15 +0000</pubDate>
     </item>
     <item>
-      <title>[Science &amp; Technology] অপটিক্যাল ফাইবার কী</title>
-      <link>https://www.prothomalo.com/technology/dp7e59bq3k</link>
-      <description>তথ্যপ্রযুক্তি ও টেলিযোগাযোগের মৌলিক বিষয় অপটিক্যাল ফাইবার।  (Source: Prothom Alo, relevance 4/5)</description>
-      <guid isPermaLink="false">https://www.prothomalo.com/technology/dp7e59bq3k</guid>
-      <category>Science &amp; Technology</category>
-      <pubDate>Mon, 07 Dec 2026 09:59:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Science &amp; Technology] এআইয়ের দাপটে চাকরির বাজারে বড় ওলট–পালট, ১৩ কোটি চাকরি হারানোর শঙ্কা, সম্ভাবনা কোথায়</title>
-      <link>https://www.prothomalo.com/business/world-business/vgwdg77ebh</link>
-      <description>কৃত্রিম বুদ্ধিমত্তা (AI) ও ভবিষ্যতের কর্মসংস্থান বা বেকারত্বের ঝুঁকি।  (Source: Prothom Alo, relevance 4/5)</description>
-      <guid isPermaLink="false">https://www.prothomalo.com/business/world-business/vgwdg77ebh</guid>
-      <category>Science &amp; Technology</category>
-      <pubDate>Mon, 07 Dec 2026 10:02:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bangladesh Affairs] India responds to Bangladesh's call for early Ganges treaty talks</title>
-      <link>https://www.thedailystar.net/news/bangladesh/diplomacy/news/india-responds-bangladeshs-call-early-ganges-treaty-talks-4354851</link>
-      <description>ভারত-বাংলাদেশ নদী কূটনীতি ও গঙ্গা চুক্তি নবায়ন সংক্রান্ত আলোচনা বাংলাদেশ affairs-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।  (Source: The Daily Star (Bangladesh), relevance 5/5)</description>
-      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/diplomacy/news/india-responds-bangladeshs-call-early-ganges-treaty-talks-4354851</guid>
-      <category>Bangladesh Affairs</category>
-      <pubDate>Mon, 07 Dec 2026 10:21:05 +0000</pubDate>
-    </item>
-    <item>
       <title>[ICT] HarmonyOS reaches 100 million devices</title>
       <link>https://www.dhakatribune.com/business/426888/harmonyos-reaches-100-million-devices</link>
       <description>প্রযুক্তি প্রতিষ্ঠান হুয়াওয়ের অপারেটিং সিস্টেম এবং প্রযুক্তিগত অগ্রগতি।  (Source: Dhaka Tribune (Business), relevance 3/5)</description>
@@ -241,28 +206,12 @@
       <pubDate>Mon, 07 Dec 2026 11:19:09 +0000</pubDate>
     </item>
     <item>
-      <title>[Economy &amp; Business] ৫২ মাসের মধ্যে নভেম্বরে সর্বনিম্ন মূল্যস্ফীতি, জীবনযাত্রায় প্রভাব কী</title>
-      <link>https://www.prothomalo.com/business/economics/8l2f0qmq2m</link>
-      <description>মূল্যস্ফীতি দেশের সামষ্টিক অর্থনীতি ও জীবনযাত্রার সাথে সরাসরি জড়িত।  (Source: Prothom Alo, relevance 4/5)</description>
-      <guid isPermaLink="false">https://www.prothomalo.com/business/economics/8l2f0qmq2m</guid>
-      <category>Economy &amp; Business</category>
-      <pubDate>Mon, 07 Dec 2026 11:46:55 +0000</pubDate>
-    </item>
-    <item>
       <title>[আইসিটি ও নীতি] What do Australian teenagers think of the social media ban one year on?</title>
       <link>https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&amp;at_campaign=rss</link>
       <description>অস্ট্রেলিয়ার অপ্রাপ্তবয়স্কদের জন্য সোশ্যাল মিডিয়া নিষিদ্ধের আইনের কার্যকারিতা নীতিগতভাবে প্রাসঙ্গিক।  (Source: BBC World, relevance 3/5)</description>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&amp;at_campaign=rss</guid>
       <category>আইসিটি ও নীতি</category>
       <pubDate>Mon, 07 Dec 2026 11:51:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bangladesh Affairs] গঙ্গার পানি বণ্টন চুক্তি নবায়নের বৈঠক নিয়ে বাংলাদেশের চিঠির জবাব দিয়েছে ভারত</title>
-      <link>https://www.prothomalo.com/bangladesh/luaegdq4fe</link>
-      <description>ভারত-বাংলাদেশ গঙ্গার পানি বণ্টন চুক্তি ও যৌথ নদী কমিশন সংক্রান্ত গুরুত্বপূর্ণ দ্বিপক্ষীয় বিষয়।  (Source: Prothom Alo, relevance 5/5)</description>
-      <guid isPermaLink="false">https://www.prothomalo.com/bangladesh/luaegdq4fe</guid>
-      <category>Bangladesh Affairs</category>
-      <pubDate>Mon, 07 Dec 2026 11:53:17 +0000</pubDate>
     </item>
     <item>
       <title>[Economy] Zahid calls for coordinated support to reintegrate women returnees</title>
@@ -279,14 +228,6 @@
       <guid isPermaLink="false">https://www.dhakatribune.com/world/europe/426907/zelensky-says-russia-%E2%80%98now-at-its-weakest-on-the</guid>
       <category>আন্তর্জাতিক বিষয়াবলি</category>
       <pubDate>Mon, 07 Dec 2026 12:11:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Bangladesh Affairs] পাহাড়পুর বৌদ্ধবিহার: আমরা সভ্যতা বিক্রি করি ৩০ টাকা দরে!</title>
-      <link>https://nagorik.prothomalo.com/travel/qbmhhu6oa7</link>
-      <description>পাহাড়পুর বৌদ্ধবিহার বাংলাদেশের ইতিহাস ও প্রত্নতাত্ত্বিক ঐতিহ্যের অংশ।  (Source: Prothom Alo, relevance 4/5)</description>
-      <guid isPermaLink="false">https://nagorik.prothomalo.com/travel/qbmhhu6oa7</guid>
-      <category>Bangladesh Affairs</category>
-      <pubDate>Mon, 07 Dec 2026 12:20:06 +0000</pubDate>
     </item>
     <item>
       <title>[Health] One dies of dengue, 838 hospitalised in 24 hours</title>
@@ -2161,6 +2102,14 @@
       <pubDate>Wed, 09 Dec 2026 19:38:41 +0000</pubDate>
     </item>
     <item>
+      <title>[Environment] Why this super El Niño is raising new questions about our changing climate</title>
+      <link>https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>এল নিনো ও বৈশ্বিক জলবায়ু পরিবর্তনের প্রভাব।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Environment</category>
+      <pubDate>Thu, 10 Dec 2026 00:27:23 +0000</pubDate>
+    </item>
+    <item>
       <title>[Environment] Dhaka tops global pollution rankings with AQI 248</title>
       <link>https://www.dhakatribune.com/bangladesh/427156/dhaka-tops-global-pollution-rankings-with-aqi-248</link>
       <description>ঢাকার বায়ু দূষণ সূচক (AQI) ও পরিবেশগত পরিস্থিতির মূল্যায়ন।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
@@ -2225,12 +2174,84 @@
       <pubDate>Thu, 10 Dec 2026 09:26:48 +0000</pubDate>
     </item>
     <item>
+      <title>[Internal Security] KNF agrees to release three hostages unconditionally, says Bom leader</title>
+      <link>https://www.dhakatribune.com/bangladesh/427182/knf-agrees-to-release-three-hostages</link>
+      <description>পার্বত্য চট্টগ্রামের নিরাপত্তা ও কেএনএফ সংক্রান্ত অভ্যন্তরীণ বিষয়।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427182/knf-agrees-to-release-three-hostages</guid>
+      <category>Internal Security</category>
+      <pubDate>Thu, 10 Dec 2026 09:38:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Economy &amp; Development] Dhaka's two landfills to generate 163MW of electricity</title>
+      <link>https://www.dhakatribune.com/bangladesh/power-energy/427183/dhaka-s-two-landfills-to-generate-163mw-of</link>
+      <description>বর্জ্য থেকে বিদ্যুৎ উৎপাদন প্রকল্প দেশের জ্বালানি খাতের উন্নয়নে গুরুত্বপূর্ণ।  (Source: Dhaka Tribune (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/power-energy/427183/dhaka-s-two-landfills-to-generate-163mw-of</guid>
+      <category>Economy &amp; Development</category>
+      <pubDate>Thu, 10 Dec 2026 09:40:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Health] Dengue: Three more die, 690 hospitalised in 24 hours</title>
+      <link>https://www.dhakatribune.com/bangladesh/health/427185/dengue-three-more-die-690-hospitalised-in-24</link>
+      <description>ডেঙ্গু পরিস্থিতি ও স্বাস্থ্য সংক্রান্ত সাম্প্রতিক তথ্য।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/health/427185/dengue-three-more-die-690-hospitalised-in-24</guid>
+      <category>Health</category>
+      <pubDate>Thu, 10 Dec 2026 10:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Ukraine: Rubio calls Zelensky’s remarks ‘ungrateful’ to US</title>
+      <link>https://www.dhakatribune.com/world/europe/427187/ukraine-rubio-calls-zelensky%E2%80%99s-remarks</link>
+      <description>ইউক্রেন যুদ্ধ ও যুক্তরাষ্ট্র-ইউক্রেন কূটনৈতিক সম্পর্ক।  (Source: Dhaka Tribune (World), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/world/europe/427187/ukraine-rubio-calls-zelensky%E2%80%99s-remarks</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 10:13:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Deve Gowda: Ganga treaty should not fall victim to political differences</title>
+      <link>https://www.dhakatribune.com/world/south-asia/427189/deve-gowda-ganga-treaty-should-not-fall-victim-to</link>
+      <description>ভারত-বাংলাদেশ গঙ্গা পানি চুক্তি নিয়ে আন্তর্জাতিক প্রতিক্রিয়া।  (Source: Dhaka Tribune (World), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/world/south-asia/427189/deve-gowda-ganga-treaty-should-not-fall-victim-to</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 10:20:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bangladesh Affairs] Speaker: Parliamentary caucus formed to strengthen human rights, peace</title>
+      <link>https://www.dhakatribune.com/bangladesh/427191/speaker-parliamentary-caucus-formed-to-strengthen</link>
+      <description>মানবাধিকার ও সংসদীয় ককাস গঠন সম্পর্কিত সাধারণ জ্ঞান।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427191/speaker-parliamentary-caucus-formed-to-strengthen</guid>
+      <category>Bangladesh Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 10:27:59 +0000</pubDate>
+    </item>
+    <item>
       <title>[International Affairs] Rohingya fear return to Myanmar as Malaysia ramps up deportations</title>
       <link>https://www.dhakatribune.com/world/asia/427186/rohingya-fear-return-to-myanmar-as-malaysia-ramps</link>
       <description>রোহিঙ্গা সংকট, মিয়ানমার পরিস্থিতি ও আন্তর্জাতিক মানবাধিকার আইনের লঙ্ঘন।  (Source: Dhaka Tribune (World), relevance 4/5)</description>
       <guid isPermaLink="false">https://www.dhakatribune.com/world/asia/427186/rohingya-fear-return-to-myanmar-as-malaysia-ramps</guid>
       <category>International Affairs</category>
       <pubDate>Thu, 10 Dec 2026 10:33:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Environment &amp; Industry] BUFT students turn textile waste into 31 fashion designs</title>
+      <link>https://www.dhakatribune.com/bangladesh/event/427193/buft-students-turn-textile-waste-into-31-fashion</link>
+      <description>বর্জ্য থেকে ফ্যাশন ডিজাইন তৈরি এবং টেক্সটাইল খাতের পরিবেশবান্ধব উদ্যোগ।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/event/427193/buft-students-turn-textile-waste-into-31-fashion</guid>
+      <category>Environment &amp; Industry</category>
+      <pubDate>Thu, 10 Dec 2026 10:38:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Internal Security] BGB chief: Efforts underway to bring back 3 abducted Bangladeshis</title>
+      <link>https://www.dhakatribune.com/bangladesh/427194/bgb-chief-efforts-underway-to-bring-back-3</link>
+      <description>বান্দরবানে অপহরণ ও আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে বিজিবি প্রধানের পদক্ষেপ।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427194/bgb-chief-efforts-underway-to-bring-back-3</guid>
+      <category>Internal Security</category>
+      <pubDate>Thu, 10 Dec 2026 10:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Public Health] Measles outbreak: Death toll reaches 1,438 as two die in 24 hours</title>
+      <link>https://www.dhakatribune.com/bangladesh/health/427195/measles-outbreak-death-toll-reaches-1-438-as-two</link>
+      <description>মেয়েদের হাম (Measles) রোগের প্রাদুর্ভাব ও জনস্বাস্থ্য পরিস্থিতি।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/health/427195/measles-outbreak-death-toll-reaches-1-438-as-two</guid>
+      <category>Public Health</category>
+      <pubDate>Thu, 10 Dec 2026 10:43:48 +0000</pubDate>
     </item>
     <item>
       <title>[Bangladesh Affairs] Bangladesh cuts water- and sanitation-related deaths by 60%</title>
@@ -2249,6 +2270,30 @@
       <pubDate>Thu, 10 Dec 2026 10:54:49 +0000</pubDate>
     </item>
     <item>
+      <title>[National Awards] Khaleda Zia awarded Begum Rokeya Padak posthumously</title>
+      <link>https://www.dhakatribune.com/bangladesh/427196/khaleda-zia-awarded-begum-rokeya-padak</link>
+      <description>বেগম রোকেয়া পদক প্রদান জাতীয় পর্যায়ে নারীদের জন্য সর্বোচ্চ রাষ্ট্রীয় সম্মাননা, বিসিএসে প্রায়ই আসে।  (Source: Dhaka Tribune (Bangladesh), relevance 5/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427196/khaleda-zia-awarded-begum-rokeya-padak</guid>
+      <category>National Awards</category>
+      <pubDate>Thu, 10 Dec 2026 10:55:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Internal Security] Salahuddin: Awaiting safe return of KNF abductees</title>
+      <link>https://www.dhakatribune.com/bangladesh/427198/salahuddin-awaiting-safe-return-of-knf-abductees</link>
+      <description>পার্বত্য চট্টগ্রামে অপহৃতদের উদ্ধার ও কেএনএফ তৎপরতা সংক্রান্ত নিরাপত্তা ইস্যু।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427198/salahuddin-awaiting-safe-return-of-knf-abductees</guid>
+      <category>Internal Security</category>
+      <pubDate>Thu, 10 Dec 2026 11:04:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bangladesh Affairs] Shama: Dhaka to turn to UN if Ganges water-sharing talks fail</title>
+      <link>https://www.dhakatribune.com/bangladesh/foreign-affairs/427188/shama-obaed-both-bangladesh-india-risk-losses</link>
+      <description>গঙ্গা পানি চুক্তি ও আন্তর্জাতিক নদীর পানিবণ্টন বাংলাদেশের পররাষ্ট্রনীতির জন্য অত্যন্ত গুরুত্বপূর্ণ।  (Source: Dhaka Tribune (Bangladesh), relevance 5/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/foreign-affairs/427188/shama-obaed-both-bangladesh-india-risk-losses</guid>
+      <category>Bangladesh Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 11:06:50 +0000</pubDate>
+    </item>
+    <item>
       <title>[History &amp; Culture] নবীনকণ্ঠে বাংলায় ধ্বনিত হলো জোয়ান বায়েজের ‘বাংলাদেশ’ গান</title>
       <link>https://www.prothomalo.com/bangladesh/focs9sa2gw</link>
       <description>বাংলাদেশের মুক্তিযুদ্ধকালীন জোয়ান বায়েজের গাওয়া ‘বাংলাদেশ’ গান ও সাংস্কৃতিক ইতিহাস।  (Source: Prothom Alo, relevance 3/5)</description>
@@ -2263,6 +2308,38 @@
       <guid isPermaLink="false">https://www.prothomalo.com/video/bangladesh/99125usqhx</guid>
       <category>Cyber Crime</category>
       <pubDate>Thu, 10 Dec 2026 11:09:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Environment] Kenya's capital risks running out of water by April 2027 if rains fail</title>
+      <link>https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>কেনিয়ায় পানি সংকট ও জলবায়ু পরিবর্তনের প্রভাব।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Environment</category>
+      <pubDate>Thu, 10 Dec 2026 11:18:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] FBI Director Kash Patel made unannounced Russia visit, US confirms</title>
+      <link>https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>যুক্তরাষ্ট্র ও রাশিয়ার মধ্যকার উচ্চপর্যায়ের কূটনৈতিক যোগাযোগ।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 11:20:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Development Projects] First flight from Dhaka airport's third terminal on Dec 16</title>
+      <link>https://www.dhakatribune.com/bangladesh/427201/first-flight-from-dhaka-airport-s-third-terminal</link>
+      <description>হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল চালু হওয়া দেশের মেগা প্রকল্পের একটি মাইলফলক।  (Source: Dhaka Tribune (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427201/first-flight-from-dhaka-airport-s-third-terminal</guid>
+      <category>Development Projects</category>
+      <pubDate>Thu, 10 Dec 2026 11:21:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Technology] Data of 1.7 million passengers stolen in Singapore Changi airport hack</title>
+      <link>https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>সাইবার নিরাপত্তা ও বিমানবন্দর ডাটা হ্যাক।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Technology</category>
+      <pubDate>Thu, 10 Dec 2026 11:25:53 +0000</pubDate>
     </item>
     <item>
       <title>[Internal Security] কেএনএফের সশস্ত্র হামলা: ৩ জন ৭ দিন ধরে জিম্মি, মুক্তির শর্ত নিয়ে জট</title>
@@ -2289,6 +2366,14 @@
       <pubDate>Thu, 10 Dec 2026 11:26:58 +0000</pubDate>
     </item>
     <item>
+      <title>[Governance] Govt seeks media partnership to safeguard democracy and rights</title>
+      <link>https://www.dhakatribune.com/bangladesh/government-affairs/427204/govt-seeks-media-partnership-to-safeguard</link>
+      <description>গণতন্ত্র ও অধিকার সুরক্ষায় গণমাধ্যমের সাথে সরকারের অংশীদারিত্ব।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/government-affairs/427204/govt-seeks-media-partnership-to-safeguard</guid>
+      <category>Governance</category>
+      <pubDate>Thu, 10 Dec 2026 11:28:13 +0000</pubDate>
+    </item>
+    <item>
       <title>[International Affairs] দক্ষিণ কোরিয়ায় প্রথমবার প্রধান বিচারপতিকে অভিশংসন</title>
       <link>https://www.prothomalo.com/world/894dqsk2v4</link>
       <description>দক্ষিণ কোরিয়ায় প্রধান বিচারপতিকে অভিশংসনের ঘটনা নজিরবিহীন হওয়ায় আন্তর্জাতিক রাজনীতি ও সংবিধানের জন্য গুরুত্বপূর্ণ।  (Source: Prothom Alo, relevance 4/5)</description>
@@ -2313,6 +2398,46 @@
       <pubDate>Thu, 10 Dec 2026 11:42:00 +0000</pubDate>
     </item>
     <item>
+      <title>[Economy] The Policy Institute: Awami League violence causes Tk3,780C economic loss in 30 days</title>
+      <link>https://www.dhakatribune.com/bangladesh/politics/427199/policy-institute-awami-league-violence-causes</link>
+      <description>রাজনৈতিক সহিংসতার কারণে অর্থনৈতিক ক্ষতির পরিমাণ সংক্রান্ত পলিসি ইনস্টিটিউটের গবেষণা।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/politics/427199/policy-institute-awami-league-violence-causes</guid>
+      <category>Economy</category>
+      <pubDate>Thu, 10 Dec 2026 11:43:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Banking] BB pushes faster, safer loan disbursement to fuel growth</title>
+      <link>https://www.dhakatribune.com/business/banks/427206/bb-pushes-faster-safer-loan-disbursement-to-fuel</link>
+      <description>বাংলাদেশ ব্যাংকের ঋণ বিতরণ নীতি ও আর্থিক অন্তর্ভুক্তির অংশ।  (Source: Dhaka Tribune (Business), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/business/banks/427206/bb-pushes-faster-safer-loan-disbursement-to-fuel</guid>
+      <category>Banking</category>
+      <pubDate>Thu, 10 Dec 2026 11:45:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Governance] Information Commission hears 10 complaints, disposes of nine</title>
+      <link>https://www.dhakatribune.com/bangladesh/427209/information-commission-hears-10-complaints</link>
+      <description>তথ্য কমিশন কর্তৃক তথ্য অধিকার আইন ও সরকারি ব্যয়ের স্বচ্ছতা নিশ্চিতকরণ।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427209/information-commission-hears-10-complaints</guid>
+      <category>Governance</category>
+      <pubDate>Thu, 10 Dec 2026 11:47:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Economy] Personal bank loans surge by over Tk18,500cr annually</title>
+      <link>https://www.dhakatribune.com/business/banks/427210/personal-bank-loans-surge-by-over-tk18-500cr</link>
+      <description>ব্যক্তিগত ঋণের বৃদ্ধি মূল্যস্ফীতি ও জীবনযাত্রার ব্যয় পর্যালোচনায় সহায়ক।  (Source: Dhaka Tribune (Business), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/business/banks/427210/personal-bank-loans-surge-by-over-tk18-500cr</guid>
+      <category>Economy</category>
+      <pubDate>Thu, 10 Dec 2026 11:47:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Public Health] Minister: No need to panic over Mpox; two patients under treatment</title>
+      <link>https://www.dhakatribune.com/bangladesh/health/427208/minister-no-need-to-panic-over-mpox-two-patients</link>
+      <description>এমপক্স (Mpox) রোগ ও জনস্বাস্থ্য সুরক্ষা সংক্রান্ত সরকারি প্রস্তুতি।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/health/427208/minister-no-need-to-panic-over-mpox-two-patients</guid>
+      <category>Public Health</category>
+      <pubDate>Thu, 10 Dec 2026 11:58:09 +0000</pubDate>
+    </item>
+    <item>
       <title>[Law &amp; Order] রেলস্টেশনে ফরাসি পর্যটকের সামনে তরুণকে হেনস্তা–মারধর, সাম্প্রদায়িক কটূক্তি</title>
       <link>https://www.prothomalo.com/bangladesh/district/yd9msddhym</link>
       <description>পর্যটকের সামনে হেনস্থা ও সাম্প্রদায়িক কটূক্তির ঘটনা আইনশৃঙ্খলা ও সামাজিক সম্প্রীতির প্রশ্ন।  (Source: Prothom Alo, relevance 3/5)</description>
@@ -2327,6 +2452,14 @@
       <guid isPermaLink="false">https://www.prothomalo.com/video/bangladesh/iyyv37gcxl</guid>
       <category>Migration</category>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Corruption &amp; ACC] Meghna-Gomti toll scam: ACC report on Hasina, 16 others due March 15</title>
+      <link>https://www.dhakatribune.com/bangladesh/corruption/427211/meghna-gomti-toll-scam-acc-report-on-hasina-16</link>
+      <description>দুর্নীতি দমন কমিশন (দুদক) কর্তৃক মেগা প্রকল্পের অনিয়ম ও তদন্ত প্রতিবেদন।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/corruption/427211/meghna-gomti-toll-scam-acc-report-on-hasina-16</guid>
+      <category>Corruption &amp; ACC</category>
+      <pubDate>Thu, 10 Dec 2026 12:00:13 +0000</pubDate>
     </item>
     <item>
       <title>[Migration] মালয়েশিয়াগামীদের স্বাস্থ্য পরীক্ষা পর্যন্ত নিয়ন্ত্রণ করা হয়, কারা সেই ‘চক্র’</title>
@@ -2345,6 +2478,14 @@
       <pubDate>Thu, 10 Dec 2026 12:07:10 +0000</pubDate>
     </item>
     <item>
+      <title>[Economy &amp; Energy] Winter gas woes deepen as Titas announces reduced RLNG supply</title>
+      <link>https://www.dhakatribune.com/bangladesh/power-energy/427212/winter-gas-woes-deepen-as-titas-announces-reduced</link>
+      <description>শীতকালে গ্যাসের সংকট ও এলএনজি সরবরাহ হ্রাস জাতীয় অর্থনীতির জ্বালানি খাতের সাথে জড়িত।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/power-energy/427212/winter-gas-woes-deepen-as-titas-announces-reduced</guid>
+      <category>Economy &amp; Energy</category>
+      <pubDate>Thu, 10 Dec 2026 12:10:08 +0000</pubDate>
+    </item>
+    <item>
       <title>[International Affairs] ট্রাম্পের হাতে আরও দুই বছর, সামনে কী বিপদ</title>
       <link>https://www.prothomalo.com/opinion/column/yie6p7e3yw</link>
       <description>মার্কিন রাজনীতি ও ডোনাল্ড ট্রাম্পের শাসনকাল আন্তর্জাতিক রাজনীতির আলোচ্য বিষয়।  (Source: Prothom Alo, relevance 3/5)</description>
@@ -2353,12 +2494,28 @@
       <pubDate>Thu, 10 Dec 2026 12:19:19 +0000</pubDate>
     </item>
     <item>
+      <title>[Economy] Titumir: Financing must be redesigned for equality, social justice</title>
+      <link>https://www.dhakatribune.com/business/427214/titumir-financing-must-be-redesigned-for</link>
+      <description>সামাজিক ন্যায়বিচার ও অর্থায়ন সম্পর্কিত অর্থনৈতিক নীতিমালার ব্যাকগ্রাউন্ড।  (Source: Dhaka Tribune (Business), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/business/427214/titumir-financing-must-be-redesigned-for</guid>
+      <category>Economy</category>
+      <pubDate>Thu, 10 Dec 2026 12:21:08 +0000</pubDate>
+    </item>
+    <item>
       <title>[ICT &amp; Security] এআই ব্যবহার করে ঢাবিতে বোমা হামলার হুমকি, গ্রেপ্তার ১</title>
       <link>https://www.prothomalo.com/video/bangladesh/ih3323gskm</link>
       <description>কৃত্রিম বুদ্ধিমত্তা (AI) অপব্যবহার করে হুমকির ঘটনায় সাইবার অপরাধ ও নিরাপত্তা জড়িত।  (Source: Prothom Alo, relevance 3/5)</description>
       <guid isPermaLink="false">https://www.prothomalo.com/video/bangladesh/ih3323gskm</guid>
       <category>ICT &amp; Security</category>
       <pubDate>Thu, 10 Dec 2026 12:24:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Social Issues] Youth, marginalised groups call for action against gender-based violence</title>
+      <link>https://www.dhakatribune.com/bangladesh/427217/youth-marginalised-groups-call-for-action-against</link>
+      <description>লিঙ্গভিত্তিক সহিংসতা প্রতিরোধ এবং জাতিসংঘ আয়োজিত সচেতনতামূলক কার্যক্রম।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427217/youth-marginalised-groups-call-for-action-against</guid>
+      <category>Social Issues</category>
+      <pubDate>Thu, 10 Dec 2026 12:35:34 +0000</pubDate>
     </item>
     <item>
       <title>[Government] ১১৬ জন বিচারককে বদলি</title>
@@ -2377,6 +2534,14 @@
       <pubDate>Thu, 10 Dec 2026 12:56:34 +0000</pubDate>
     </item>
     <item>
+      <title>[History &amp; Culture] Vandalised Liberation War sculpture in Savar remains in ruins</title>
+      <link>https://www.dhakatribune.com/bangladesh/nation/427224/vandalised-liberation-war-sculpture-in-savar</link>
+      <description>মুক্তিযুদ্ধের ভাস্কর্য ভাঙচুর ও সংরক্ষণ সংক্রান্ত ঐতিহাসিক সচেতনতা।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/nation/427224/vandalised-liberation-war-sculpture-in-savar</guid>
+      <category>History &amp; Culture</category>
+      <pubDate>Thu, 10 Dec 2026 13:00:52 +0000</pubDate>
+    </item>
+    <item>
       <title>[International Affairs] রাশিয়ায় গোপন সফরে কেন গেলেন এফবিআইয়ের পরিচালক কাশ প্যাটেল</title>
       <link>https://www.prothomalo.com/world/europe/pvp0jg9jws</link>
       <description>যুক্তরাষ্ট্রের এফবিআই প্রধানের রাশিয়া সফর আন্তর্জাতিক ভূরাজনীতির অংশ।  (Source: Prothom Alo, relevance 3/5)</description>
@@ -2393,12 +2558,36 @@
       <pubDate>Thu, 10 Dec 2026 13:04:26 +0000</pubDate>
     </item>
     <item>
+      <title>[Liberation War] 11 December 1971, Jessore witnesses historic victory rally</title>
+      <link>https://www.dhakatribune.com/bangladesh/nation/427228/10-december-1971-jessore-witnesses-historic</link>
+      <description>১৯৭১ সালের ডিসেম্বরের ঐতিহাসিক ঘটনাবলি ও বিজয় দিবস সংশ্লিষ্ট।  (Source: Dhaka Tribune (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/nation/427228/10-december-1971-jessore-witnesses-historic</guid>
+      <category>Liberation War</category>
+      <pubDate>Thu, 10 Dec 2026 13:10:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Liberation War] Tangail Liberation Day Friday</title>
+      <link>https://www.dhakatribune.com/bangladesh/nation/427229/tangail-liberation-day-friday</link>
+      <description>টাঙ্গাইল মুক্ত দিবস মুক্তিযুদ্ধের ইতিহাস ও স্থানীয় ইতিহাসের অংশ।  (Source: Dhaka Tribune (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/nation/427229/tangail-liberation-day-friday</guid>
+      <category>Liberation War</category>
+      <pubDate>Thu, 10 Dec 2026 13:14:57 +0000</pubDate>
+    </item>
+    <item>
       <title>[Government] আগামী ২১ জানুয়ারি প্রথম ধাপে ১ হাজার ৩৫টি ইউপি নির্বাচনের তফসিল ঘোষণা ইসির</title>
       <link>https://www.prothomalo.com/video/bangladesh/vfdblqr7xy</link>
       <description>নির্বাচন কমিশনের স্থানীয় সরকার নির্বাচন সংক্রান্ত তফসিল ঘোষণা সংবিধান ও নির্বাচন ব্যবস্থার অংশ।  (Source: Prothom Alo, relevance 4/5)</description>
       <guid isPermaLink="false">https://www.prothomalo.com/video/bangladesh/vfdblqr7xy</guid>
       <category>Government</category>
       <pubDate>Thu, 10 Dec 2026 13:27:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Human Rights] Speakers: Human rights situation unchanged since July uprising</title>
+      <link>https://www.dhakatribune.com/bangladesh/427230/speakers-human-rights-situation-unchanged-since</link>
+      <description>সাইবার নিরাপত্তা আইন ও মানবাধিকার পরিস্থিতি সংক্রান্ত পর্যালোচনা।  (Source: Dhaka Tribune (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427230/speakers-human-rights-situation-unchanged-since</guid>
+      <category>Human Rights</category>
+      <pubDate>Thu, 10 Dec 2026 13:27:57 +0000</pubDate>
     </item>
     <item>
       <title>[International Affairs] West Bengal seeks new identity as ‘Paschim Banga’</title>
@@ -2409,6 +2598,14 @@
       <pubDate>Thu, 10 Dec 2026 13:36:22 +0000</pubDate>
     </item>
     <item>
+      <title>[Education] Milon: Govt wants to build Bangladesh into regional hub for higher education</title>
+      <link>https://www.dhakatribune.com/bangladesh/education/427232/milon-govt-wants-to-build-bangladesh-into</link>
+      <description>উচ্চশিক্ষাকে আঞ্চলিক হাবে পরিণত করার সরকারি পরিকল্পনা।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/education/427232/milon-govt-wants-to-build-bangladesh-into</guid>
+      <category>Education</category>
+      <pubDate>Thu, 10 Dec 2026 13:37:09 +0000</pubDate>
+    </item>
+    <item>
       <title>[Environment] সাকার মাছ যে ৬ পদ্ধতিতে নির্মূল হতে পারে</title>
       <link>https://www.prothomalo.com/opinion/column/g6uzvlbfyw</link>
       <description>সাকার মাছের ক্ষতিকর প্রভাব এবং জীববৈচিত্র্য সংরক্ষণের পরিবেশগত বিষয়।  (Source: Prothom Alo, relevance 3/5)</description>
@@ -2417,12 +2614,628 @@
       <pubDate>Thu, 10 Dec 2026 13:42:04 +0000</pubDate>
     </item>
     <item>
+      <title>[International Affairs] Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end</title>
+      <link>https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>পুতিনের বক্তব্য ও ইউক্রেন যুদ্ধ দীর্ঘায়িত হওয়ার ঘোষণা।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 13:44:50 +0000</pubDate>
+    </item>
+    <item>
       <title>[Development] শাহজালালের তৃতীয় টার্মিনাল থেকে ফ্লাইট উড়বে বিজয় দিবসে</title>
       <link>https://www.prothomalo.com/bangladesh/yhb2diwsmc</link>
       <description>হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনালের কার্যক্রম শুরু দেশের অবকাঠামোগত উন্নয়ন।  (Source: Prothom Alo, relevance 3/5)</description>
       <guid isPermaLink="false">https://www.prothomalo.com/bangladesh/yhb2diwsmc</guid>
       <category>Development</category>
       <pubDate>Thu, 10 Dec 2026 14:01:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bangladesh History &amp; Culture] President hails Begum Rokeya as revolutionary, stresses preservation of her legacy</title>
+      <link>https://www.dhakatribune.com/bangladesh/nation/427236/president-hails-begum-rokeya-as-revolutionary</link>
+      <description>বেগম রোকেয়ার অবদান এবং তাঁর জন্মস্থান সংরক্ষণ সংক্রান্ত রাষ্ট্রীয় উদ্যোগ।  (Source: Dhaka Tribune (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/nation/427236/president-hails-begum-rokeya-as-revolutionary</guid>
+      <category>Bangladesh History &amp; Culture</category>
+      <pubDate>Thu, 10 Dec 2026 14:06:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Geography &amp; Diplomacy] Bangladesh raises alarm over unilateral withdrawal of transboundary river water</title>
+      <link>https://www.dhakatribune.com/bangladesh/foreign-affairs/427235/bangladesh-raises-alarm-over-unilateral-withdrawal</link>
+      <description>আন্তঃসীমান্ত নদীর পানি একতরফা প্রত্যাহার ও পরিবেশগত প্রভাব ভূ-রাজনীতিতে গুরুত্বপূর্ণ।  (Source: Dhaka Tribune (Bangladesh), relevance 5/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/foreign-affairs/427235/bangladesh-raises-alarm-over-unilateral-withdrawal</guid>
+      <category>Geography &amp; Diplomacy</category>
+      <pubDate>Thu, 10 Dec 2026 14:10:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ICT &amp; E-Governance] a2i launches UI Design Challenge to improve government websites</title>
+      <link>https://www.dhakatribune.com/bangladesh/nation/427238/a2i-launches-ui-design-challenge-to-improve</link>
+      <description>a2i কর্তৃক সরকারি ওয়েবসাইটের মানোন্নয়ন উদ্যোগ ও ডিজাইন প্রতিযোগিতা।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/nation/427238/a2i-launches-ui-design-challenge-to-improve</guid>
+      <category>ICT &amp; E-Governance</category>
+      <pubDate>Thu, 10 Dec 2026 14:24:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Science &amp; ICT] ‘14th Int’l Conference on Electrical and Computer Engineering’ begins at BUET</title>
+      <link>https://www.dhakatribune.com/bangladesh/nation/427240/%E2%80%9814th-int%E2%80%99l-conference-on-electrical-and-computer</link>
+      <description>বুয়েটের আন্তর্জাতিক ইঞ্জিনিয়ারিং কনফারেন্স প্রযুক্তি ও উচ্চশিক্ষার সাথে জড়িত।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/nation/427240/%E2%80%9814th-int%E2%80%99l-conference-on-electrical-and-computer</guid>
+      <category>Science &amp; ICT</category>
+      <pubDate>Thu, 10 Dec 2026 14:29:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Judiciary] 116 judges transferred to various posts</title>
+      <link>https://www.dhakatribune.com/bangladesh/427242/116-judges-transferred-to-various-posts</link>
+      <description>বিচারকদের বদলি ও বিচার বিভাগের প্রশাসনিক কার্যক্রম।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427242/116-judges-transferred-to-various-posts</guid>
+      <category>Judiciary</category>
+      <pubDate>Thu, 10 Dec 2026 14:42:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Governance] Parliamentary body calls for action against irregularities in PPP projects</title>
+      <link>https://www.dhakatribune.com/bangladesh/427243/parliamentary-body-calls-for-action-against</link>
+      <description>পিপিপি (পাবলিক-প্রাইভেট পার্টনারশিপ) প্রকল্পে স্বচ্ছতা ও সংসদীয় কমিটির ভূমিকা।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427243/parliamentary-body-calls-for-action-against</guid>
+      <category>Governance</category>
+      <pubDate>Thu, 10 Dec 2026 14:52:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] What can Germany's far-right AfD do with its new power in east?</title>
+      <link>https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>জার্মানির উগ্র ডানপন্থী রাজনীতির উত্থান।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 16:12:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Internal Security] Hopes rise for release of three KNF hostages</title>
+      <link>https://www.dhakatribune.com/bangladesh/427247/hopes-rise-for-release-of-three-knf-hostages</link>
+      <description>পার্বত্য চট্টগ্রামের পাহাড়ি অঞ্চলের নিরাপত্তা ও কেএনএফ ইস্যু।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427247/hopes-rise-for-release-of-three-knf-hostages</guid>
+      <category>Internal Security</category>
+      <pubDate>Thu, 10 Dec 2026 16:53:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Relations] Ganges treaty expires tomorrow, no new deal in sight</title>
+      <link>https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in</link>
+      <description>গঙ্গা নদীর পানি চুক্তি এবং আন্তর্জাতিক পানিসম্পদ কূটনীতি অত্যন্ত গুরুত্বপূর্ণ।  (Source: Dhaka Tribune (Bangladesh), relevance 5/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in</guid>
+      <category>International Relations</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[международный] 211 repatriated from Libya, Greece</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/211-repatriated-libya-greece-4358036</link>
+      <description>অবৈধ অভিবাসন ও repatriation সংক্রান্ত তথ্য, যা আন্তর্জাতিক সম্পর্ক ও অর্থনীতির সাথে যুক্ত।  (Source: The Daily Star (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/211-repatriated-libya-greece-4358036</guid>
+      <category>международный</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আইন ও সংবিধান] Old repressive laws continue to threaten civil liberties</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/old-repressive-laws-continue-threaten-civil-liberties-4358066</link>
+      <description>নাগরিক স্বাধীনতা ও পুরোনো আইন নিয়ে আইনি বিতর্ক, যা সমসাময়িক প্রেক্ষাপটে লক্ষণীয়।  (Source: The Daily Star (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/old-repressive-laws-continue-threaten-civil-liberties-4358066</guid>
+      <category>আইন ও সংবিধান</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[জনসংখ্যা নীতি] ‘No more than two children’</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/no-more-two-children-4358061</link>
+      <description>পারিবারিক পরিকল্পনা ও জনসংখ্যা নিয়ন্ত্রণের স্লোগান পুনর্বহাল, যা জনমিতি ও স্বাস্থ্যনীতির জন্য গুরুত্বপূর্ণ।  (Source: The Daily Star (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/no-more-two-children-4358061</guid>
+      <category>জনসংখ্যা নীতি</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ইতিহাস] From the road of exile to the road of freedom</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/the-road-exile-the-road-freedom-4358156</link>
+      <description>মুক্তিযুদ্ধের স্মৃতিবিজড়িত ঐতিহাসিক পথ ও পটভূমি সংক্রান্ত নিবন্ধ।  (Source: The Daily Star (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/the-road-exile-the-road-freedom-4358156</guid>
+      <category>ইতিহাস</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[বাংলাদেশ ইতিহাস] Victory day celebrations: A push for cultural revival</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/victory-day-celebrations-push-cultural-revival-4358201</link>
+      <description>নির্বাচিত সরকারের অধীনে বিজয় দিবস উদযাপন, যা সাম্প্রতিক রাজনৈতিক পরিবর্তনের প্রেক্ষাপট নির্দেশ করে।  (Source: The Daily Star (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/victory-day-celebrations-push-cultural-revival-4358201</guid>
+      <category>বাংলাদেশ ইতিহাস</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[অর্থনীতি] Come forward, govt will stand by you</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/come-forward-govt-will-stand-you-4358206</link>
+      <description>উদ্যোক্তা তৈরিতে সরকারের সহায়তা বিষয়ক বক্তব্য, যা অর্থনৈতিক নীতির সাথে সম্পর্কিত।  (Source: The Daily Star (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/come-forward-govt-will-stand-you-4358206</guid>
+      <category>অর্থনীতি</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[জাতীয় সেবা] Shastho Batayan back in service</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/shastho-batayan-back-service-4358211</link>
+      <description>স্বাস্থ্য খাতের জাতীয় হেল্পলাইন পুনরায় চালু হওয়া সংক্রান্ত তথ্য, যা প্রিলিমিনারি ও সুশাসনের জন্য প্রাসঙ্গিক।  (Source: The Daily Star (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/shastho-batayan-back-service-4358211</guid>
+      <category>জাতীয় সেবা</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[বাংলাদেশ রাজনীতি] Hafiz fears return of political violence</title>
+      <link>https://www.thedailystar.net/news/bangladesh/news/hafiz-fears-return-political-violence-4358216</link>
+      <description>রাজনৈতিক সহিংসতার আশঙ্কা সংক্রান্ত খবর, যা দেশের আইনশৃঙ্খলা পরিস্থিতির পটভূমি বুঝতে কাজে লাগতে পারে।  (Source: The Daily Star (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/hafiz-fears-return-political-violence-4358216</guid>
+      <category>বাংলাদেশ রাজনীতি</category>
+      <pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Canada has been quietly building its first ever foreign spy service, Carney says</title>
+      <link>https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>কানাডার নতুন গোয়েন্দা সংস্থা গঠন সংক্রান্ত তথ্য।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 18:01:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Ukrainian strike on Russian city of Taganrog kills 14, authorities say</title>
+      <link>https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>রাশিয়া-ইউক্রেন যুদ্ধের সর্বশেষ পরিস্থিতি।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 19:23:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Technology] AI firms want Australia to change copyright laws - artists are crying foul</title>
+      <link>https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>এআই ও কপিরাইট আইন সংক্রান্ত আন্তর্জাতিক বিতর্ক।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Technology</category>
+      <pubDate>Thu, 10 Dec 2026 19:28:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[মানবাধিকার] MPs, rights advocates call for accountability for enforced disappearances</title>
+      <link>https://www.thedailystar.net/news/bangladesh/rights/news/mps-rights-advocates-call-accountability-enforced-disappearances-4358166</link>
+      <description>গুমের বিরুদ্ধে জবাবদিহিতা ও আইনি সংস্কারের দাবি, যা সংবিধান ও মানবাধিকার অধ্যায়ের জন্য গুরুত্বপূর্ণ।  (Source: The Daily Star (Bangladesh), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/rights/news/mps-rights-advocates-call-accountability-enforced-disappearances-4358166</guid>
+      <category>মানবাধিকার</category>
+      <pubDate>Thu, 10 Dec 2026 19:52:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses</title>
+      <link>https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>রাশিয়ার রাজনৈতিক পরিস্থিতি ও পুতিনের প্রেস কনফারেন্স।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 21:37:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?</title>
+      <link>https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>ইসরায়েলের রাজনৈতিক পালাবদল।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 22:12:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Gadi Eisenkot is Israel's new PM – how could it change the country?</title>
+      <link>https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইজেনকোটের ক্ষমতা গ্রহণ।  (Source: BBC World, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 00:12:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International] World reacts as Eisenkot ousts Netanyahu as Israeli PM</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss</link>
+      <description>মধ্যপ্রাচ্যের ভূরাজনীতি ও আন্তর্জাতিক সম্পর্কের জন্য গুরুত্বপূর্ণ পটভূমি।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss</guid>
+      <category>International</category>
+      <pubDate>Fri, 11 Dec 2026 00:38:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Bangladesh Affairs] India-Bangladesh water treaty set to expire with no deal in sight</title>
+      <link>https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>ভারত-বাংলাদেশ পানি চুক্তি নবায়ন নিয়ে জটিলতা, যা পররাষ্ট্র নীতিতে গুরুত্বপূর্ণ।  (Source: BBC World, relevance 5/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Bangladesh Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 00:42:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International] Israel’s new PM Eisenkot holds first cabinet meeting</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss</link>
+      <description>মধ্যপ্রাচ্যের রাজনীতি ও ইসরায়েলের সরকার পরিবর্তনের সাধারণ জ্ঞান।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss</guid>
+      <category>International</category>
+      <pubDate>Fri, 11 Dec 2026 01:19:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Technology &amp; Economy] Nvidia’s Huang announces new safeguards to prevent chip transfers to China</title>
+      <link>https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss</link>
+      <description>যুক্তরাষ্ট্র-চীন প্রযুক্তি যুদ্ধ ও বাণিজ্যের পটভূমি বুঝতে সাহায্য করবে।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss</guid>
+      <category>Technology &amp; Economy</category>
+      <pubDate>Fri, 11 Dec 2026 01:34:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Eisenkot ousts Netanyahu as PM, promising 'new chapter' for Israel</title>
+      <link>https://www.dhakatribune.com/world/asia/427255/eisenkot-ousts-netanyahu-as-pm-promising-new</link>
+      <description>ইসরায়েলের নতুন প্রধানমন্ত্রী নির্বাচন ও রাজনৈতিক পরিবর্তন।  (Source: Dhaka Tribune (World), relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/world/asia/427255/eisenkot-ousts-netanyahu-as-pm-promising-new</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 01:44:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International] US, South Korea agree to resume nuclear submarine and fuel talks</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss</link>
+      <description>যুক্তরাষ্ট্র ও দক্ষিণ কোরিয়ার পারমাণবিক আলোচনা আন্তর্জাতিক সম্পর্কের জন্য গুরুত্বপূর্ণ।  (Source: Al Jazeera, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss</guid>
+      <category>International</category>
+      <pubDate>Fri, 11 Dec 2026 02:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Technology] Huang says Nvidia will overhaul chip sales model amid smuggling concerns</title>
+      <link>https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>এনভিডিয়ার চিপ বিক্রি ও প্রযুক্তি বাণিজ্যনীতি।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Technology</category>
+      <pubDate>Fri, 11 Dec 2026 02:42:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Netanyahu is out. So what’s next for Palestinians?</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss</link>
+      <description>ইসরায়েল-ফিলিস্তিন সংঘাতের ভবিষ্যৎ গতিপ্রকৃতি।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 02:45:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Anthony Albanese reassures Australians after high profile cyber attacks</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>সাইবার নিরাপত্তা ও জি২০ শীর্ষ সম্মেলন প্রসঙ্গ।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 03:11:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Thai PM Anutin Charnvirakul survives no-confidence vote</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss</link>
+      <description>থাইল্যান্ডের রাজনৈতিক পরিস্থিতি ও আস্থাভোট।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 03:25:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] US House votes again to end war on Iran, with support of four Republicans</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss</link>
+      <description>মার্কিন কংগ্রেসের বৈদেশিক নীতি ও যুদ্ধবিরতি প্রস্তাব।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 04:16:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Environment] Cyclone lashes Maldives after triggering floods in Sri Lanka</title>
+      <link>https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>ঘূর্ণিঝড় ও জলবায়ু পরিবর্তন জনিত প্রাকৃতিক দুর্যোগ।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Environment</category>
+      <pubDate>Fri, 11 Dec 2026 04:17:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Technology] Anthropic says ‘catastrophic’ AI risks have grown since last assessment</title>
+      <link>https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss</link>
+      <description>কৃত্রিম বুদ্ধিমত্তার সম্ভাব্য ঝুঁকি ও নিরাপত্তা।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss</guid>
+      <category>Technology</category>
+      <pubDate>Fri, 11 Dec 2026 04:18:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu</title>
+      <link>https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>ইসরায়েলের নতুন সরকারের মন্ত্রিসভার বৈঠক।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 04:22:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Will the US government shut down? Here’s what to know</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss</link>
+      <description>মার্কিন সরকারের শাটডাউন ও বাজেট সংকট।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 04:26:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Environment] Dhaka ranks world's most polluted city on Friday morning</title>
+      <link>https://www.dhakatribune.com/bangladesh/dhaka/427262/dhaka-ranks-world-s-most-polluted-city-on-friday</link>
+      <description>ঢাকার বায়ু দূষণ ও একিউআই সূচক পরিবেশগত পরিস্থিতির জন্য গুরুত্বপূর্ণ।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/dhaka/427262/dhaka-ranks-world-s-most-polluted-city-on-friday</guid>
+      <category>Environment</category>
+      <pubDate>Fri, 11 Dec 2026 04:42:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Current Affairs] Who is Time Person of The Year Dario Amodei?</title>
+      <link>https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>টাইম পারসন অব দ্য ইয়ার এবং কৃত্রিম বুদ্ধিমত্তা বিতর্ক।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Current Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 04:44:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Economy] Gold prices drop by Tk5,252 per bhori</title>
+      <link>https://www.dhakatribune.com/bangladesh/427263/gold-prices-drop-by-tk5-252-per-bhori</link>
+      <description>স্বর্ণের দামের ওঠানামা দেশের অভ্যন্তরীণ অর্থনীতির সাথে সম্পর্কিত।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427263/gold-prices-drop-by-tk5-252-per-bhori</guid>
+      <category>Economy</category>
+      <pubDate>Fri, 11 Dec 2026 04:51:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Economy] Africa's $10bn startup boom in question as firms close shop</title>
+      <link>https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>আফ্রিকার স্টার্টআপ খাত ও অর্থনৈতিক মন্দা।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>Economy</category>
+      <pubDate>Fri, 11 Dec 2026 04:57:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আন্তর্জাতিক রাজনীতি] আইজেনকট হলেন ইসরায়েলের প্রধানমন্ত্রী</title>
+      <link>https://www.prothomalo.com/world/middle-east/aaijenktt-hlen-israayyeler-prdhaanmntrii</link>
+      <description>ইসরায়েলের নতুন প্রধানমন্ত্রী নিয়োগ সংক্রান্ত গুরুত্বপূর্ণ আন্তর্জাতিক রাজনৈতিক পরিবর্তন।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/world/middle-east/aaijenktt-hlen-israayyeler-prdhaanmntrii</guid>
+      <category>আন্তর্জাতিক রাজনীতি</category>
+      <pubDate>Fri, 11 Dec 2026 04:59:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Can Eisenkot match Netanyahu’s closeness to Trump?</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss</link>
+      <description>ইসরায়েল-যুক্তরাষ্ট্র দ্বিপক্ষীয় সম্পর্কের ভবিষ্যৎ।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 04:59:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[পরিবেশ ও ভূগোল] সমুদ্রের তলদেশে নিউইয়র্কের চেয়ে ১৯ গুণ বড় বন!</title>
+      <link>https://www.prothomalo.com/video/international/utdv85xypt</link>
+      <description>সমুদ্রের তলদেশের বন ও পরিবেশগত আবিষ্কার, যা ভূগোল ও পরিবেশ বিজ্ঞানের জন্য প্রাসঙ্গিক।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/video/international/utdv85xypt</guid>
+      <category>পরিবেশ ও ভূগোল</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ব্যাংকিং অর্থনীতি] ব্যাংক খাতে মোট আমানত ২২ লাখ কোটি টাকা, ২০ শতাংশই মতিঝিল ও গুলশানে</title>
+      <link>https://www.prothomalo.com/business/bank/ksctuptpn8</link>
+      <description>ব্যাংক খাতের মোট আমানত ও এর ভৌগোলিক কেন্দ্রীকরণ, যা দেশের অর্থনৈতিক বৈষম্য ও ব্যাংকিং খাতের অধ্যয়নে কাজে লাগে।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/business/bank/ksctuptpn8</guid>
+      <category>ব্যাংকিং অর্থনীতি</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[পরিবেশ ও ভূগোল] সমুদ্রের তলদেশে নিউইয়র্কের চেয়ে ১৯ গুণ বড় বন!</title>
+      <link>https://www.prothomalo.com/video/international/dq1fu3x7z0</link>
+      <description>সমুদ্রের তলদেশের বন ও পরিবেশগত আবিষ্কার, যা ভূগোল ও পরিবেশ বিজ্ঞানের জন্য প্রাসঙ্গিক।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/video/international/dq1fu3x7z0</guid>
+      <category>পরিবেশ ও ভূগোল</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Sudanese find refuge in Chad again as war upturns West Darfur</title>
+      <link>https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss</link>
+      <description>সুদানের গৃহযুদ্ধ ও শরণার্থী সংকট।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 05:02:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Can a government-backed telecoms company weaken Yemen’s Houthis?</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss</link>
+      <description>ইয়েমেনের গৃহযুদ্ধ ও টেলিকম নিয়ন্ত্রণ লড়াই।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 05:04:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Lebanese army launch flares as pro-Hezbollah protests enter 10th day</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss</link>
+      <description>লেবানন ও হিজবুল্লাহর অভ্যন্তরীণ রাজনৈতিক অস্থিরতা।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 05:11:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আইসিটি] গুগল ওয়ার্কস্পেসে যুক্ত হচ্ছে জেমিনাইয়ের এআই এজেন্ট, যেসব কাজ করা যাবে</title>
+      <link>https://www.prothomalo.com/technology/artificial-intelligence/9m0nxhejhb</link>
+      <description>কৃত্রিম বুদ্ধিমত্তা (AI) ও গুগল ওয়ার্কস্পেসে জেমিনাই এজেন্টের ব্যবহার, যা কম্পিউটার ও আইসিটি বিষয়ের জন্য উপযোগী।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/technology/artificial-intelligence/9m0nxhejhb</guid>
+      <category>আইসিটি</category>
+      <pubDate>Fri, 11 Dec 2026 05:18:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Modi’s Canada visit signals sharp break from Trudeau-era tensions</title>
+      <link>https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss</link>
+      <description>ভারত ও কানাডার কূটনৈতিক সম্পর্কের বরফ গলানো।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 05:20:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আন্তর্জাতিক সম্পর্ক] ‘গাজার কসাই’ নেতানিয়াহুর বিদায়কে বিজয় হিসেবে দেখছে ইরান, আইজেনকটকে অভিনন্দন ট্রাম্প ও বিশ্বনেতাদের</title>
+      <link>https://www.prothomalo.com/world/middle-east/cmp979r33g</link>
+      <description>মধ্যপ্রাচ্যের রাজনৈতিক ক্ষমতার পটপরিবর্তন ও গাজা সংকট সংক্রান্ত আন্তর্জাতিক প্রতিক্রিয়া।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/world/middle-east/cmp979r33g</guid>
+      <category>আন্তর্জাতিক সম্পর্ক</category>
+      <pubDate>Fri, 11 Dec 2026 05:25:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ব্যাংকিং ও প্রযুক্তি] অ্যামেক্স কার্ডে গুগল পে সেবা চালু করল সিটি ব্যাংক</title>
+      <link>https://www.prothomalo.com/business/pupu2ldqzu</link>
+      <description>সিটি ব্যাংকের মাধ্যমে গুগল পে সেবা চালুকরণ, যা ডিজিটাল ফিন্যান্স ও ব্যাংকিং খাতের অগ্রগতি নির্দেশ করে।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/business/pupu2ldqzu</guid>
+      <category>ব্যাংকিং ও প্রযুক্তি</category>
+      <pubDate>Fri, 11 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[বাংলাদেশ ইতিহাস] পাকিস্তানি সেনাদের একের পর এক আত্মসমর্পণ</title>
+      <link>https://www.prothomalo.com/bangladesh/qo7pizqz0z</link>
+      <description>১৯৭১ সালের মুক্তিযুদ্ধে পাকিস্তানি বাহিনীর আত্মসমর্পণের ঐতিহাসিক ঘটনাবলি।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/bangladesh/qo7pizqz0z</guid>
+      <category>বাংলাদেশ ইতিহাস</category>
+      <pubDate>Fri, 11 Dec 2026 05:37:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Iran hails 'defeat' of Netanyahu, 'butcher of Gaza'</title>
+      <link>https://www.dhakatribune.com/world/middle-east/427266/iran-hails-defeat-of-netanyahu-butcher-of</link>
+      <description>মধ্যপ্রাচ্য রাজনীতি ও ইসরায়েল-ইরান সম্পর্ক।  (Source: Dhaka Tribune (World), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/world/middle-east/427266/iran-hails-defeat-of-netanyahu-butcher-of</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 05:54:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[অর্থনীতি] রিজার্ভের অর্থ ব্যবহারে কৌশলী হতে হবে</title>
+      <link>https://www.prothomalo.com/business/analysis/lac32zypkm</link>
+      <description>বৈদেশিক মুদ্রার রিজার্ভ ও আইএমএফের হিসাব পদ্ধতি (বিপিএম৬), যা অর্থনীতির প্রশ্নপত্রে খুবই গুরুত্বপূর্ণ।  (Source: Prothom Alo, relevance 5/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/business/analysis/lac32zypkm</guid>
+      <category>অর্থনীতি</category>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Cubans' mental health at breaking point as US blockade bites</title>
+      <link>https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>মার্কিন নীতি ও কিউবার অর্থনৈতিক ও মানবিক সংকট।  (Source: BBC World, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&amp;at_campaign=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 06:03:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[বিজ্ঞান] সৌরজগতের বাইরে থাকা একটি গ্রহে তিনটি চাঁদ থাকার সম্ভাবনা</title>
+      <link>https://www.prothomalo.com/technology/science/jkhcy5vyca</link>
+      <description>মহাকাশ বিজ্ঞান ও নতুন গ্রহের চাঁদ আবিষ্কার সংক্রান্ত কৌতূহলোদ্দীপক তথ্য।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/technology/science/jkhcy5vyca</guid>
+      <category>বিজ্ঞান</category>
+      <pubDate>Fri, 11 Dec 2026 06:18:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Human Rights] Thousands of migrant children were detained in Europe, some alone</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss</link>
+      <description>ইউরোপে অভিবাসী শিশু আটকের মানবিক সংকট।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss</guid>
+      <category>Human Rights</category>
+      <pubDate>Fri, 11 Dec 2026 06:33:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আন্তর্জাতিক সম্পর্ক] আইজেনকট প্রধানমন্ত্রী হওয়ার পর এখন ইসরায়েল–যুক্তরাষ্ট্র সম্পর্ক কেমন হবে</title>
+      <link>https://www.prothomalo.com/world/middle-east/cafwqv0irt</link>
+      <description>ইসরায়েল-যুক্তরাষ্ট্র সম্পর্ক ও নতুন নেতৃত্বের প্রভাব, যা আন্তর্জাতিক রাজনীতিতে গুরুত্বপূর্ণ।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/world/middle-east/cafwqv0irt</guid>
+      <category>আন্তর্জাতিক সম্পর্ক</category>
+      <pubDate>Fri, 11 Dec 2026 06:39:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[কৃষি ও খাদ্যনিরাপত্তা] খাদ্যনিরাপত্তা উপেক্ষা করে বন্য প্রাণীর খামার কেন</title>
+      <link>https://www.prothomalo.com/opinion/column/4uu2bihnxv</link>
+      <description>খাদ্যনিরাপত্তা ও পুষ্টির উৎস সংক্রান্ত পরিসংখ্যান, যা প্রিলিমিনারির জন্য সহায়ক হতে পারে।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/opinion/column/4uu2bihnxv</guid>
+      <category>কৃষি ও খাদ্যনিরাপত্তা</category>
+      <pubDate>Fri, 11 Dec 2026 06:53:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Governance] Mahdi Amin claims highest level of press freedom in first 10 months of govt</title>
+      <link>https://www.dhakatribune.com/bangladesh/427269/mahdi-amin-claims-highest-level-of-press-freedom</link>
+      <description>বাকস্বাধীনতা ও গণমাধ্যমের স্বাধীনতা সংক্রান্ত সরকারি মূল্যায়ন।  (Source: Dhaka Tribune (Bangladesh), relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.dhakatribune.com/bangladesh/427269/mahdi-amin-claims-highest-level-of-press-freedom</guid>
+      <category>Governance</category>
+      <pubDate>Fri, 11 Dec 2026 07:10:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আন্তর্জাতিক রাজনীতি] ইউক্রেনের পরাজয় ঠেকাতে রাশিয়ার অর্থ আছে না!</title>
+      <link>https://www.prothomalo.com/opinion/column/wvsmzb5tug</link>
+      <description>রাশিয়া-ইউক্রেন যুদ্ধ ও অর্থনৈতিক অবরোধ সংক্রান্ত বৈশ্বিক বিশ্লেষণ।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/opinion/column/wvsmzb5tug</guid>
+      <category>আন্তর্জাতিক রাজনীতি</category>
+      <pubDate>Fri, 11 Dec 2026 07:16:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Spain braces for the return of exiled separatist leader Carles Puigdemont</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss</link>
+      <description>স্পেন ও কাতালোনিয়ার রাজনৈতিক সংকট।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 07:56:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Economy] Asia’s stock markets plunge as AI, interest rate fears rattle investors</title>
+      <link>https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss</link>
+      <description>এশিয়ার স্টক মার্কেটে পতন ও অর্থনৈতিক প্রভাব।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss</guid>
+      <category>Economy</category>
+      <pubDate>Fri, 11 Dec 2026 07:59:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[বাণিজ্য ও রপ্তানি] নতুন রপ্তানি পণ্য সয়া কেক, শূন্য থেকে আবার শুরু</title>
+      <link>https://www.prothomalo.com/business/industry/qnfzbrz5gz</link>
+      <description>নতুন রপ্তানি পণ্য সয়া কেক এবং রপ্তানি বাজারের গতিপ্রকৃতি, যা অর্থনীতি ও বাণিজ্য খাতের জন্য গুরুত্বপূর্ণ।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/business/industry/qnfzbrz5gz</guid>
+      <category>বাণিজ্য ও রপ্তানি</category>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[স্বাস্থ্য] কেন থাইরয়েড বড় হয়, কখন সতর্ক হবেন এবং চিকিৎসা কী</title>
+      <link>https://www.prothomalo.com/lifestyle/health/edvy838onf</link>
+      <description>থাইরয়েড গ্রন্থি সংক্রান্ত স্বাস্থ্য সচেতনতামূলক তথ্য।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/lifestyle/health/edvy838onf</guid>
+      <category>স্বাস্থ্য</category>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[বিজ্ঞান ও ইতিহাস] ভুল করে সৃষ্টি হওয়া পাঁচটি যুগান্তকারী আবিষ্কার</title>
+      <link>https://www.bondhushava.com/feature/s963p3okzy</link>
+      <description>ঐতিহাসিক কিছু আবিষ্কারের পটভূমি, যা সাধারণ জ্ঞানের জন্য পড়তে পারে।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.bondhushava.com/feature/s963p3okzy</guid>
+      <category>বিজ্ঞান ও ইতিহাস</category>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[নিরাপত্তা] ঢাকাসহ ৯ জেলায় ১১০ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৬১</title>
+      <link>https://www.prothomalo.com/bangladesh/capital/vx2vzqe1mn</link>
+      <description>আইনশৃঙ্খলা রক্ষায় বিজিবি মোতায়েন সংক্রান্ত তথ্য।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/bangladesh/capital/vx2vzqe1mn</guid>
+      <category>নিরাপত্তা</category>
+      <pubDate>Fri, 11 Dec 2026 08:11:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[আন্তর্জাতিক রাজনীতি] ক্ষমতা হারানো যুদ্ধবাজ নেতানিয়াহুর সামনে এখন কী অপেক্ষা করছে</title>
+      <link>https://www.prothomalo.com/world/middle-east/wcm0m8p351</link>
+      <description>ইসরায়েলি রাজনীতির পরিবর্তন ও নেতানিয়াহুর রাজনৈতিক ভবিষ্যৎ, যা আন্তর্জাতিক প্রেক্ষাপটে গুরুত্বপূর্ণ।  (Source: Prothom Alo, relevance 4/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/world/middle-east/wcm0m8p351</guid>
+      <category>আন্তর্জাতিক রাজনীতি</category>
+      <pubDate>Fri, 11 Dec 2026 08:14:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Technology] ‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss</link>
+      <description>এআই প্রযুক্তি ব্যবহারের নিরাপত্তা ঝুঁকি।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss</guid>
+      <category>Technology</category>
+      <pubDate>Fri, 11 Dec 2026 08:21:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>[International Affairs] Battle against armed gangs leaves Haitian neighbourhood under siege</title>
+      <link>https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss</link>
+      <description>হাইতির গ্যাং সহিংসতা ও রাজনৈতিক অস্থিতিশীলতা।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss</guid>
+      <category>International Affairs</category>
+      <pubDate>Fri, 11 Dec 2026 08:27:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[স্থানীয় উন্নয়ন] গর্ভকালীন সেবায় ৬৪ জেলার মধ্যে শীর্ষে কুষ্টিয়া</title>
+      <link>https://www.prothomalo.com/bangladesh/district/8ww5443we5</link>
+      <description>মাতৃস্বাস্থ্য ও শিক্ষায় কুষ্টিয়া জেলার শীর্ষস্থান অর্জন, যা জেলাভিত্তিক তুলনামূলক তথ্যের জন্য কাজের।  (Source: Prothom Alo, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.prothomalo.com/bangladesh/district/8ww5443we5</guid>
+      <category>স্থানীয় উন্নয়ন</category>
+      <pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Economy &amp; Technology] US chip controls are alienating allies rather than containing China</title>
+      <link>https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss</link>
+      <description>মার্কিন চিপ নিয়ন্ত্রণ নীতি ও আন্তর্জাতিক বাণিজ্য বিরোধ।  (Source: Al Jazeera, relevance 3/5)</description>
+      <guid isPermaLink="false">https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss</guid>
+      <category>Economy &amp; Technology</category>
+      <pubDate>Fri, 11 Dec 2026 08:30:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
