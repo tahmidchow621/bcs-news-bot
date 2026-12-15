@@ -4,7 +4,7 @@
 2. Ask Gemini to score each headline for BCS relevance (AI sees only IDs + text).
 3. Map accepted IDs back to the real URLs and write docs/bcs-daily.xml.
 """
-import json, os, re, sys, time
+import json, os, re, signal, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -120,7 +120,8 @@ def score_batch(client, batch):
             try:
                 resp = client.models.generate_content(
                     model=model, contents=prompt,
-                    config={"response_mime_type": "application/json", "temperature": 0.2})
+                    config={"response_mime_type": "application/json", "temperature": 0.2,
+                            "http_options": {"timeout": 90_000}})  # 90 s hard cap per call
                 text = re.sub(r"^```(?:json)?|```$", "", resp.text.strip(), flags=re.M).strip()
                 return json.loads(text)
             except Exception as e:
@@ -154,6 +155,11 @@ def build_feed(items):
 
 # ---------------------------------------------------------------- main
 def main():
+    # Hard kill after 25 minutes — prevents the GitHub Actions 6 h timeout
+    # (cron job should finish in under 5 minutes normally)
+    signal.signal(signal.SIGALRM, lambda s, f: sys.exit("[error] script exceeded 25-minute wall-clock limit"))
+    signal.alarm(25 * 60)
+
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         sys.exit("Set GEMINI_API_KEY")
