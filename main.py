@@ -30,7 +30,8 @@ FEEDS = {
 # Tried in order; if one is retired/unavailable (404) the next is used automatically.
 # Model names verified against https://ai.google.dev/gemini-api/docs/models
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-4-hydrogen",
-                      "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] if m]
+                      "gemini-4-neon", "gemini-3.5-flash-lite",
+                      "gemini-3.1-flash-lite"] if m]
 MIN_SCORE = int(os.environ.get("MIN_SCORE", "3"))   # keep items scoring >= this
 MAX_AGE_HOURS = 36
 BATCH_SIZE = 60
@@ -161,6 +162,7 @@ def main():
     today = datetime.now(timezone.utc).date().isoformat()
 
     articles = collect(state["seen"])
+    total_scored = 0
     for start in range(0, len(articles), BATCH_SIZE):
         batch = articles[start:start + BATCH_SIZE]
         results = score_batch(client, batch)
@@ -173,6 +175,7 @@ def main():
             except (KeyError, ValueError, IndexError, TypeError):
                 continue
             scored_ids.add(i)
+            total_scored += 1
             if score >= MIN_SCORE:
                 state["items"].append({**a, "score": score,
                                        "category": clean(r.get("category"), 40) or "General",
@@ -180,6 +183,9 @@ def main():
         # mark as seen only what the AI actually scored, so failures retry tomorrow
         for i in scored_ids:
             state["seen"][batch[i]["link"]] = today
+
+    if articles and total_scored == 0:
+        sys.exit(f"[error] scoring failed for all {len(articles)} articles — Gemini API unreachable or all models retired")
 
     # prune old state
     keep_from = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).date().isoformat()
